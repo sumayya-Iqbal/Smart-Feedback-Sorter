@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Smart Feedback Sorter
 
 An AI-powered feedback management system built with React, n8n, Groq, Google Sheets, and Gmail.
@@ -122,4 +121,3 @@ The project was tested with seven feedback scenarios, including:
 =======
 # Smart-Feedback-Sorter
 AI-powered customer feedback classification and automation using React, n8n, Groq, Google Sheets, and Gmail.
->>>>>>> 188d246a226cec1333162e75eecabf7a2ef547a2
